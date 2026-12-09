@@ -207,6 +207,10 @@
     400,
     800
   ],
+  "cover-cryptographie-post-quantique": [
+    400,
+    800
+  ],
   "cover-cve-guide": [
     400,
     800
@@ -459,6 +463,18 @@
     400,
     800
   ],
+  "cover-memoire-persistante-claude-code": [
+    400,
+    800
+  ],
+  "cover-mercure-symfony-real-time": [
+    400,
+    800
+  ],
+  "cover-mercure-symfony": [
+    400,
+    800
+  ],
   "cover-messenger-hexagonal": [
     400,
     800
@@ -583,6 +599,10 @@
     400,
     800
   ],
+  "cover-php-profiling": [
+    400,
+    800
+  ],
   "cover-php-psr-standards": [
     400,
     800
@@ -631,6 +651,10 @@
     400,
     800
   ],
+  "cover-post-quantum-cryptography": [
+    400,
+    800
+  ],
   "cover-postman-gitlab": [
     400,
     800
@@ -640,6 +664,10 @@
     800
   ],
   "cover-pourquoi-symfony": [
+    400,
+    800
+  ],
+  "cover-profiling-php": [
     400,
     800
   ],
