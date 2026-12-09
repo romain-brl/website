@@ -207,6 +207,10 @@
     400,
     800
   ],
+  "cover-cryptographie-post-quantique": [
+    400,
+    800
+  ],
   "cover-cve-guide": [
     400,
     800
@@ -339,10 +343,6 @@
     400,
     800
   ],
-  "cover-evenements-2025": [
-    400,
-    800
-  ],
   "cover-evenements-symfony-php": [
     400,
     800
@@ -460,6 +460,10 @@
     800
   ],
   "cover-mcp-symfony-php": [
+    400,
+    800
+  ],
+  "cover-memoire-persistante-claude-code": [
     400,
     800
   ],
@@ -644,6 +648,10 @@
     800
   ],
   "cover-playwright": [
+    400,
+    800
+  ],
+  "cover-post-quantum-cryptography": [
     400,
     800
   ],
@@ -848,10 +856,6 @@
     800
   ],
   "cover-tech-docs": [
-    400,
-    800
-  ],
-  "cover-tech-events-2025": [
     400,
     800
   ],
